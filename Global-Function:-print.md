@@ -9,7 +9,7 @@ New lines are not automatically appended so make sure to use `\n` whenever you w
 | 1 | string  |                    | String to output |
 
 ## Return Value
-None
+This function has no return value
 
 ## Example
 ```lua
