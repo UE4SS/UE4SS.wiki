@@ -1,4 +1,4 @@
-These are the API functions available in Lua.  
+These are the Lua API functions available in UE4SS.  
 Updated for version: 1.1.  
 Current status: incomplete.
 
