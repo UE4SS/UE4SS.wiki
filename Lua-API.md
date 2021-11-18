@@ -10,3 +10,5 @@ Updated for version: 1.1
 [OffsetInternalInfo](https://github.com/UE4SS/UE4SS/wiki/Table:-OffsetInternalInfo)  
 [ArrayPropertyInfo](https://github.com/UE4SS/UE4SS/wiki/Table:-ArrayPropertyInfo)  
 [CustomPropertyInfo](https://github.com/UE4SS/UE4SS/wiki/Table:-CustomPropertyInfo)  
+
+## Global Functions
