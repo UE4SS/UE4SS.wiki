@@ -1,6 +1,8 @@
 The `PropertyTypes` table contains type information for Unreal Engine properties.  
 This is primarily used with the `RegisterCustomProperty` Lua function.
 
+***
+
 ## Structure
 ```
 ObjectProperty      | internal_value
