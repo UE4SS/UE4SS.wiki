@@ -7,12 +7,12 @@ This function mimics the function [StaticConstructObject_Internal](https://docs.
 |----|-----------|-------------|
 | 1  | UClass    | The class of the object to construct |
 | 2  | UObject   | The outer to construct the object inside |
-| 3  | FName     | Optional, 64 bit integer |
+| 3  | FName     | Optional |
 | 4  | integer   | Optional, 64 bit integer |
 | 5  | integer   | Optional, 64 bit integer |
-| 6  | bool      | Optional, 64 bit integer |
-| 7  | bool      | Optional, 64 bit integer |
-| 8  | UObject   | Optional, 64 bit integer |
+| 6  | bool      | Optional |
+| 7  | bool      | Optional |
+| 8  | UObject   | Optional |
 | 9  | integer   | Optional, 64 bit integer |
 | 10 | integer   | Optional, 64 bit integer |
 | 11 | integer   | Optional, 64 bit integer |
@@ -25,9 +25,9 @@ This function mimics the function [StaticConstructObject_Internal](https://docs.
 | 3  | integer   | Optional, 64 bit integer representation (ComparisonIndex & Number) of an FName |
 | 4  | integer   | Optional, 64 bit integer |
 | 5  | integer   | Optional, 64 bit integer |
-| 6  | bool      | Optional, 64 bit integer |
-| 7  | bool      | Optional, 64 bit integer |
-| 8  | UObject   | Optional, 64 bit integer |
+| 6  | bool      | Optional |
+| 7  | bool      | Optional |
+| 8  | UObject   | Optional |
 | 9  | integer   | Optional, 64 bit integer |
 | 10 | integer   | Optional, 64 bit integer |
 | 11 | integer   | Optional, 64 bit integer |
