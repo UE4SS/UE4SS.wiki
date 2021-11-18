@@ -3,7 +3,6 @@ This is primarily used with the `RegisterCustomProperty` Lua function.
 
 
 ## Structure
-```
 | Key          | Value                      |
 |--------------|----------------------------|
 | ObjectProperty           | internal_value |
@@ -23,4 +22,3 @@ This is primarily used with the `RegisterCustomProperty` Lua function.
 | WeakObjectProperty       | internal_value |
 | EnumProperty             | internal_value |
 | TextProperty             | internal_value |
-```
