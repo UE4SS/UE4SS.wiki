@@ -16,3 +16,4 @@ Updated for version: 1.1.
 [FindAllOf](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-FindAllOf)  
 [RegisterKeyBind](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-RegisterKeyBind)  
 [RegisterHook](https://github.com/UE4SS/UE4SS/wiki/RegisterHook)  
+[FName](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-FName)  
