@@ -7,3 +7,6 @@ Updated for version: 1.1
 [Key](https://github.com/UE4SS/UE4SS/wiki/Table:-Key)  
 [ModifierKey](https://github.com/UE4SS/UE4SS/wiki/Table:-ModifierKey)  
 [PropertyTypes](https://github.com/UE4SS/UE4SS/wiki/Table:-PropertyTypes)  
+[OffsetInternalInfo](https://github.com/UE4SS/UE4SS/wiki/Table:-OffsetInternalInfo)  
+[ArrayPropertyInfo](https://github.com/UE4SS/UE4SS/wiki/Table:-ArrayPropertyInfo)  
+[CustomPropertyInfo](https://github.com/UE4SS/UE4SS/wiki/Table:-CustomPropertyInfo)  
