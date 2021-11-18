@@ -18,6 +18,11 @@ For more information see: [Unreal Engine API -> StaticFindObject](https://docs.u
 | 3 | string  | Name of the object to find |
 | 4 | bool    | Whether to require an exact match with the UClass parameter |
 
+## Return Value (overload #1 & #2)
+| # | Type          | Information |
+|---|---------------|-------------|
+| 1 | UObject, UClass, or AActor | Object is only valid if an instance was found |
+
 ## Example (overload #1)
 ```lua
 local CharacterInstance = StaticFindObject("/Script/Engine.Character")
