@@ -1,7 +1,7 @@
 The `ModifierKey` table contains Microsoft virtual key-code strings that are meant to be modifier keys such as `CONTROL` and `ALT`.
 
-This table is automatically populated with data.  
-Do not modify the data inside this table.
+**This table is automatically populated with data.  **
+**Do not modify the data inside this table.**
 
 Example
 ```lua
