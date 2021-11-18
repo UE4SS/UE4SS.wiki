@@ -32,18 +32,18 @@ end)
 ## Advanced Example (overload #1)
 This registers a key bind with a callback that does nothing unless there are no widgets currently open
 ```lua
-local AreAnyWidgetsOpen = false
+local AnyWidgetsOpen = false
 
 RegisterHook("/Script/UMG.UserWidget:Construct", function()
-    AreAnyWidgetsOpen = true
+    AnyWidgetsOpen = true
 end)
 
 RegisterHook("/Script/UMG.UserWidget:Destruct", function()
-    AreAnyWidgetsOpen = false
+    AnyWidgetsOpen = false
 end)
 
 RegisterKeyBind(Key.B, function()
-    if AreAnyWidgetsOpen then return end
+    if AnyWidgetsOpen then return end
     print("Key 'B' hit, while no widgets are open.\n")
 end)
 ```
