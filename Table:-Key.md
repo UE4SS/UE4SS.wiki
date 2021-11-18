@@ -4,9 +4,7 @@ Example
 ```lua
 local enter_key = Key.RETURN
 ```
-
 ---
-
 This is the full list of key code strings:
 ```md
 LEFT_MOUSE_BUTTON
