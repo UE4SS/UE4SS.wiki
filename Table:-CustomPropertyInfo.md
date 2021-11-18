@@ -6,10 +6,10 @@ The `CustomPropertyInfo` table contains information about a custom property.
 | Key            | Value Type       | Sub Type           | Information |
 |----------------|------------------|--------------------|-------------|
 | Name           | string           |                    | Name to use with the __index metamethod |
-| Type           | table            | PropertyTypes      |
+| Type           | table            | [PropertyTypes](https://github.com/UE4SS/UE4SS/wiki/Table:-PropertyTypes)|
 | BelongsToClass | string           |                    | Full class name without type, that this property belongs to
-| OffsetInternal | integer or table | OffsetInternalInfo | Sub Type only valid if Type is table
-| ArrayProperty  | table            | ArrayPropertyInfo  | Only use when 'Type' is PropertyTypes.ArrayProperty
+| OffsetInternal | integer or table | [OffsetInternalInfo](https://github.com/UE4SS/UE4SS/wiki/Table:-OffsetInternalInfo)| Sub Type only valid if Type is table
+| ArrayProperty  | table            | [ArrayPropertyInfo](https://github.com/UE4SS/UE4SS/wiki/Table:-ArrayPropertyInfo)| Only use when 'Type' is PropertyTypes.ArrayProperty
 
 ## Simple Example
 Creates a custom property with the name `MySimpleCustomProperty` that accesses whatever data is at offset `0xF40` in any instance of class `Character` as if it was an `IntProperty`.
