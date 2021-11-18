@@ -1,7 +1,6 @@
 The `OffsetInternalInfo` table contains information related to a custom property.
 
-**This table is NOT automatically populated with data.  
-You must supply data yourself when using this table.**
+**You must supply data yourself when using this table.**
 
 ## Structure
 | Key            | Value Type     | Information |
