@@ -7,3 +7,11 @@ The `OffsetInternalInfo` table contains information related to a custom property
 |----------------|----------------|-------------|
 | Property       | string         | Name of the property to use as relative start instead of base |
 | RelativeOffset | integer        | Offset from relative start to this property |
+
+## Example
+```lua
+local PropertyInfo = [
+    ["Property"] = "HistoryBuffer",
+    ["RelativeOffest"] = 0x10
+]
+```
