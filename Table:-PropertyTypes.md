@@ -1,29 +1,26 @@
 The `PropertyTypes` table contains type information for Unreal Engine properties.  
 This is primarily used with the `RegisterCustomProperty` Lua function.
 
-| Key          | Value       |
-|--------------|-----------|
-| Test         | Test      |
-| Test         | Test      |
 
 ## Structure
 ```
-ObjectProperty      | internal_value
-Int8Property        | internal_value
-Int16Property       | internal_value
-IntProperty         | internal_value
-Int64Property       | internal_value
-NameProperty        | internal_value
-FloatProperty       | internal_value
-StrProperty         | internal_value
-ByteProperty"       | internal_value
-BoolProperty        | internal_value
-ArrayProperty       | internal_value
-MapProperty         | internal_value
-StructProperty      | internal_value
-ClassProperty       | internal_value
-WeakObjectProperty  | internal_value
-EnumProperty        | internal_value
-TextProperty        | internal_value
-StrProperty         | internal_value
+| Key          | Value                      |
+|--------------|----------------------------|
+| ObjectProperty           | internal_value |
+| Int8Property             | internal_value |
+| Int16Property            | internal_value |
+| IntProperty              | internal_value |
+| Int64Property            | internal_value |
+| NameProperty             | internal_value |
+| FloatProperty            | internal_value |
+| StrProperty              | internal_value |
+| ByteProperty             | internal_value |
+| BoolProperty             | internal_value |
+| ArrayProperty            | internal_value |
+| MapProperty              | internal_value |
+| StructProperty           | internal_value |
+| ClassProperty            | internal_value |
+| WeakObjectProperty       | internal_value |
+| EnumProperty             | internal_value |
+| TextProperty             | internal_value |
 ```
