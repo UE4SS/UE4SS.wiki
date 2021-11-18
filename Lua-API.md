@@ -10,4 +10,4 @@ Updated for version: 1.1
 [CustomPropertyInfo](https://github.com/UE4SS/UE4SS/wiki/Table:-CustomPropertyInfo)  
 
 ## Global Functions
-[RegisterCustomProperty](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-RegisterCustomProperty)
+[RegisterCustomProperty(table CustomPropertyInfo)](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-RegisterCustomProperty)
