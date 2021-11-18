@@ -1,5 +1,10 @@
 The `Key` table contains Microsoft virtual key-code strings.
 
+Example
+```lua
+local enter_key = Key.RETURN
+```
+
 This is the full list of key code strings:
 ```md
 LEFT_MOUSE_BUTTON
@@ -167,9 +172,4 @@ PLAY
 ZOOM
 PA1
 OEM_CLEAR
-```
-
-Example
-```lua
-local enter_key = Key.RETURN
 ```
