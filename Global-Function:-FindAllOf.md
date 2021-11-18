@@ -11,7 +11,11 @@ This function cannot be used to find non-instances or default instances.
 Outputs the name of all objects that inherit from the `Actor` class.
 ```lua
 local ActorInstances = FindAllOf("Actor")
-for Index, ActorInstance in pairs(ActorInstances) do
-    print(string.format("[%d] %s\n", Index, ActorInstance:GetFullName()))
+if not ActorInstances then
+    print("No instances of 'Actor' were found\n")
+else
+    for Index, ActorInstance in pairs(ActorInstances) do
+        print(string.format("[%d] %s\n", Index, ActorInstance:GetFullName()))
+    end
 end
 ```
