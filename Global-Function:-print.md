@@ -4,9 +4,9 @@ This function cannot be used to format strings, please use `string.format` for s
 New lines are not automatically appended so make sure to use `\n` whenever you want a new line.
 
 ## Parameters
-| # | Type    | Sub Type           | Information |
-|---|---------|--------------------|-------------|
-| 1 | string  |                    | String to output |
+| # | Type    | Information      |
+|---|---------|------------------|
+| 1 | string  | String to output |
 
 ## Example
 ```lua
