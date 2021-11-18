@@ -10,7 +10,7 @@ CONTROL
 ALT
 ```
 
-Example
+## Example
 ```lua
 local CTRL_Key = ModifierKey.CONTROL
 ```
