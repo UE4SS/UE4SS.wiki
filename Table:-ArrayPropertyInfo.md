@@ -5,7 +5,7 @@ The `ArrayPropertyInfo` table contains type information for custom ArrayProperty
 ## Structure
 | Key            | Value Type             | Sub Type      |
 |----------------|------------------------|---------------|
-| Type           | table                  | PropertyTypes |
+| Type           | table                  | [PropertyTypes](https://github.com/UE4SS/UE4SS/wiki/Table:-PropertyTypes)|
 
 ## Example
 ```lua
