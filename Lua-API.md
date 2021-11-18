@@ -1,4 +1,7 @@
 These are the API functions available in Lua.
 
 Updated for version: 1.1
-
+---
+## Table Definitions
+[Key](https://github.com/UE4SS/UE4SS/wiki/Table:-Key)
+[ModifierKey](https://github.com/UE4SS/UE4SS/wiki/Table:-ModifierKey)
