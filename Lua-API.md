@@ -11,7 +11,6 @@ Current status: incomplete.
 [CustomPropertyInfo](https://github.com/UE4SS/UE4SS/wiki/Table:-CustomPropertyInfo)  
 
 ## Global Functions
-[RegisterCustomProperty](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-RegisterCustomProperty)  
 [StaticFindObject](https://github.com/UE4SS/UE4SS/wiki/Global-Function%3A-StaticFindObject)  
 [FindFirstOf](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-FindFirstOf)  
 [FindAllOf](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-FindAllOf)  
@@ -19,3 +18,4 @@ Current status: incomplete.
 [RegisterHook](https://github.com/UE4SS/UE4SS/wiki/RegisterHook)  
 [FName](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-FName)  
 [StaticConstructObject](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-StaticConstructObject)  
+[RegisterCustomProperty](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-RegisterCustomProperty)  
