@@ -18,3 +18,4 @@ Current status: incomplete.
 [RegisterKeyBind](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-RegisterKeyBind)  
 [RegisterHook](https://github.com/UE4SS/UE4SS/wiki/RegisterHook)  
 [FName](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-FName)  
+[StaticConstructObject](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-StaticConstructObject)  
