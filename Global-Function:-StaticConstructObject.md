@@ -35,7 +35,7 @@ This function mimics the function [StaticConstructObject_Internal](https://docs.
 ## Return Value
 | # | Type    | Information |
 |---|---------|-------------|
-| 1 | UObject | Constructed object |
+| 1 | UObject | Object is only valid if an object was successfully constructed |
 
 ## Example
 This example constructs a UConsole object.
