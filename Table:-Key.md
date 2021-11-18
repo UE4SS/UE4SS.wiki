@@ -3,10 +3,6 @@ The `Key` table contains Microsoft virtual key-code strings.
 **This table is automatically populated with data.  
 Do not modify the data inside this table.**
 
-Example
-```lua
-local enter_key = Key.RETURN
-```
 ---
 This is the full list of key code strings:
 ```md
@@ -175,4 +171,9 @@ PLAY
 ZOOM
 PA1
 OEM_CLEAR
+```
+
+## Example
+```lua
+local enter_key = Key.RETURN
 ```
