@@ -32,6 +32,11 @@ This function mimics the function [StaticConstructObject_Internal](https://docs.
 | 10 | integer   | Optional, 64 bit integer |
 | 11 | integer   | Optional, 64 bit integer |
 
+## Return Value
+| # | Type    | Information |
+|---|---------|-------------|
+| 1 | UObject | Constructed object |
+
 ## Example
 This example constructs a UConsole object.
 ```lua
