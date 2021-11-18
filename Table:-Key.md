@@ -3,8 +3,7 @@ The `Key` table contains Microsoft virtual key-code strings.
 **This table is automatically populated with data.  
 Do not modify the data inside this table.**
 
----
-This is the full list of key code strings:
+## Key-code strings
 ```md
 LEFT_MOUSE_BUTTON
 RIGHT_MOUSE_BUTTON
