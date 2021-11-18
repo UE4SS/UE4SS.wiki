@@ -1,6 +1,6 @@
 The `StaticFindObject` function is used to find any object that inherits from `UObject` that currently exists in memory.
 
-This function is the recommended way of retrieving non-instance objects such as objects of type UClass of UFunction.  
+This function is the recommended way of retrieving non-instance objects such as objects of type UClass or UFunction.  
 
 ## Parameters (overload #1)
 | # | Type    | Sub Type           | Information |
