@@ -3,9 +3,9 @@ The `FindFirstOf` function will find the first non-default instance of the suppl
 This function cannot be used to find non-instances or default instances.
 
 ## Parameters
-| # | Type    | Sub Type           | Information |
-|---|---------|--------------------|-------------|
-| 1 | string  |                    | Short name of the class to find an instance of |
+| # | Type    | Information |
+|---|---------|-------------|
+| 1 | string  | Short name of the class to find an instance of |
 
 ## Example
 ```lua
