@@ -1,7 +1,7 @@
 The `Key` table contains Microsoft virtual key-code strings.
 
-This table is automatically populated with data.  
-Do not modify the data inside this table.
+**This table is automatically populated with data.  
+Do not modify the data inside this table.**
 
 Example
 ```lua
