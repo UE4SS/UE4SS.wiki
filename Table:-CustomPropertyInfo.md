@@ -23,6 +23,7 @@ local CustomPropertyInfo = {
 ```
 
 ## Advanced Example
+Creates a custom property with the name `MyAdvancedCustomProperty` that accesses whatever data is at offset `0xF40` in any instance of class `Character` as if it was an `ArrayProperty` with an inner type of `IntProperty`.
 ```lua
 local CustomPropertyInfo = {
     ["Name"] = "MyAdvancedCustomProperty",
