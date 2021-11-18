@@ -10,7 +10,7 @@ This function cannot be used to find non-instances or default instances.
 ## Return Value
 | # | Type          | Information |
 |---|---------------|-------------|
-| 1 | nil or table | nil if no instances were found, otherwise a numerically indexed table of all instances |
+| 1 | nil or table | nil if no instances were found, otherwise a numerically indexed table of all instances (type: UObject, UClass, or AActor) |
 
 ## Example
 Outputs the name of all objects that inherit from the `Actor` class.
