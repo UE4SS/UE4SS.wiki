@@ -1,5 +1,7 @@
 The `RegisterCustomProperty` function is used to register custom properties for use just as if it were a reflected native or BP property.
 
+This is an advanced function that's used to add support for non-reflected properties.
+
 ## Parameters
 | Type    | Sub Type           | Information |
 |---------|--------------------|-------------|
