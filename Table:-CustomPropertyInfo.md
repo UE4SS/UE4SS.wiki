@@ -9,4 +9,14 @@ The `CustomPropertyInfo` table contains information about a custom property.
 | Type           | table            | PropertyTypes      |
 | BelongsToClass | string           |                    | Full class name without type, that this property belongs to
 | OffsetInternal | integer or table | OffsetInternalInfo | Sub Type only valid if Type is table
-| ArrayProperty  | table            | ArrayPropertyInfo  | Optional
+| ArrayProperty  | table            | ArrayPropertyInfo  | Only use when 'Type' is PropertyTypes.ArrayProperty
+
+## Simple Example
+```lua
+local CustomPropertyInfo = {
+    ["Name"] = "MySimpleCustomProperty",
+    ["Type"] = PropertyTypes.IntProperty,
+    ["BelongsToClass"] = "/Script/Engine.Character"
+    ["OffsetInternal"] = 0xF40
+}
+```
