@@ -10,7 +10,7 @@ This function cannot be used to find non-instances or default instances.
 ## Return Value
 | # | Type          | Information |
 |---|---------------|-------------|
-| 1 | UObject | A UObject that's only valid if an instance was found |
+| 1 | UObject, UClass, or AActor | Object is only valid if an instance was found |
 
 ## Example
 ```lua
