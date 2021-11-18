@@ -9,4 +9,4 @@ This overload mimics [FName::FName](https://docs.unrealengine.com/4.27/en-US/API
 ## Parameters (overload #2)
 | # | Type     | Information |
 |---|----------|-------------|
-| 1 | integer  | 64-bit integer, covering both 'ComparisonIndex' and 'Number' that you'd like to get an FName representation of |
+| 1 | integer  | 64-bit integer, covering both 'ComparisonIndex' and 'Number', that you'd like to get an FName representation of |
