@@ -5,7 +5,7 @@ This is an advanced function that's used to add support for non-reflected proper
 ## Parameters
 | Type    | Sub Type           | Information |
 |---------|--------------------|-------------|
-| table   | CustomPropertyInfo | A table containing all of the required information for registering a custom property |
+| table   | [CustomPropertyInfo](https://github.com/UE4SS/UE4SS/wiki/Table%3A-CustomPropertyInfo) | A table containing all of the required information for registering a custom property |
 
 ## Example
 Registers a custom property with the name `MySimpleCustomProperty` that accesses whatever data is at offset `0xF40` in any instance of class `Character` as if it was an `IntProperty`.
