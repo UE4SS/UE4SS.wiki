@@ -4,7 +4,7 @@ Example
 ```lua
 local CTRL_Key = ModifierKey.CONTROL
 ```
-
+---
 This is the full list of modifier key code strings:
 ```md
 SHIFT
