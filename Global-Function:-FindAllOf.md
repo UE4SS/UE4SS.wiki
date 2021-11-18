@@ -7,6 +7,11 @@ This function cannot be used to find non-instances or default instances.
 |---|---------|-------------|
 | 1 | string  | Short name of the class to find instances of |
 
+## Return Value
+| # | Type          | Information |
+|---|---------------|-------------|
+| 1 | bool or table | nil if no instances were found, otherwise a numerically indexed table of all instances |
+
 ## Example
 Outputs the name of all objects that inherit from the `Actor` class.
 ```lua
