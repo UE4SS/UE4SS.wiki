@@ -11,6 +11,7 @@ Current status: incomplete.
 [CustomPropertyInfo](https://github.com/UE4SS/UE4SS/wiki/Table:-CustomPropertyInfo)  
 
 ## Global Functions
+[print](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-print)  
 [StaticFindObject](https://github.com/UE4SS/UE4SS/wiki/Global-Function%3A-StaticFindObject)  
 [FindFirstOf](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-FindFirstOf)  
 [FindAllOf](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-FindAllOf)  
