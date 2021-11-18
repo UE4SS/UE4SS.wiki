@@ -4,6 +4,11 @@ This is primarily used with the `RegisterCustomProperty` Lua function.
 **This table is automatically populated with data.  
 Do not modify the data inside this table.**
 
+## Example
+```lua
+local PropertyType = PropertyTypes.ObjectProperty
+```
+
 ## Structure
 | Key                      | Value          |
 |--------------------------|----------------|
