@@ -1,7 +1,7 @@
 The `PropertyTypes` table contains type information for Unreal Engine properties.  
 This is primarily used with the `RegisterCustomProperty` Lua function.
 
-| One          | Two       |
+| Key          | Value       |
 |--------------|-----------|
 | Test         | Test      |
 | Test         | Test      |
