@@ -3,8 +3,8 @@ This is primarily used with the `RegisterCustomProperty` Lua function.
 
 
 ## Structure
-| Key          | Value                      |
-|--------------|----------------------------|
+| Key                      | Value          |
+|--------------------------|----------------|
 | ObjectProperty           | internal_value |
 | Int8Property             | internal_value |
 | Int16Property            | internal_value |
