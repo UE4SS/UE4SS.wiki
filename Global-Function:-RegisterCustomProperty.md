@@ -1,6 +1,6 @@
 The `RegisterCustomProperty` function is used to register custom properties for use just as if it were a reflected native or BP property.
 
-This is an advanced function that's used to add support for non-reflected properties.
+This is an advanced function that's used to add support for non-reflected properties in the `__index` metamethod in multiple metatables.
 
 ## Parameters
 | # | Type    | Sub Type           | Information |
