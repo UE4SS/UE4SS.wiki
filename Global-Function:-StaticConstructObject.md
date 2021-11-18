@@ -32,3 +32,22 @@ This function mimics the function [StaticConstructObject_Internal](https://docs.
 | 10 | integer   | Optional, 64 bit integer |
 | 11 | integer   | Optional, 64 bit integer |
 
+## Example
+This example constructs a UConsole object.
+```lua
+local Engine = FindFirstOf("Engine")
+local ConsoleClass = Engine.ConsoleClass
+local GameViewport = Engine.GameViewport
+
+if not ConsoleClass:IsValid() or not GameViewport:IsValid() then
+    print("Was unable to construct UConsole because the console class didn't exist\n")
+else
+    local CreatedConsole = StaticConstructObject(ConsoleClass, GameViewport, 0, 0, 0, nil, false, false, nil)
+
+    if CreatedConsole:IsValid() then
+        print(string.format("CreatedConsole: %s\n", CreatedConsole:GetFullName()))
+    else
+        print("Was unable to construct UConsole\n")
+    end
+end
+```
