@@ -24,7 +24,7 @@ end)
 
 ## Example (overload #2)
 ```lua
-RegisterKeyBind(Key.O, {ModifierKey.CONTROL, ModifierKey.ALT} function()
+RegisterKeyBind(Key.O, {ModifierKey.CONTROL, ModifierKey.ALT}, function()
     print("Key 'CTRL + ALT + O' hit.\n")
 end)
 ```
