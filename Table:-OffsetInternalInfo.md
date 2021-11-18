@@ -10,8 +10,8 @@ The `OffsetInternalInfo` table contains information related to a custom property
 
 ## Example
 ```lua
-local PropertyInfo = [
+local PropertyInfo = {
     ["Property"] = "HistoryBuffer",
-    ["RelativeOffest"] = 0x10
-]
+    ["RelativeOffset"] = 0x10
+}
 ```
