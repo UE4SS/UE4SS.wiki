@@ -13,3 +13,4 @@ Updated for version: 1.1.
 [RegisterCustomProperty](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-RegisterCustomProperty)  
 [StaticFindObject](https://github.com/UE4SS/UE4SS/wiki/Global-Function%3A-StaticFindObject)  
 [FindFirstOf](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-FindFirstOf)  
+[FindAllOf](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-FindAllOf)  
