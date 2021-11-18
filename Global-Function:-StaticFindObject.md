@@ -9,7 +9,7 @@ This function is the recommended way of retrieving non-instance objects such as 
 
 
 ## Parameters (overload #2)
-The parameters for this overload mimics the `StaticFindObject` function from UE4.
+The parameters for this overload mimics the `StaticFindObject` function from UE4.  
 For more information see: [Unreal Engine API -> StaticFindObject](https://docs.unrealengine.com/4.27/en-US/API/Runtime/CoreUObject/UObject/StaticFindObject/)
 | # | Type    | Sub Type           | Information |
 |---|---------|--------------------|-------------|
