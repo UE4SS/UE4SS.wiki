@@ -1,0 +1,10 @@
+The `OffsetInternalInfo` table contains information related to a custom property.
+
+**This table is NOT automatically populated with data.  
+You must supply data yourself when using this table.**
+
+## Structure
+| Key            | Value Type     | Information |
+|----------------|----------------|-------------|
+| Property       | string         | Name of the property to use as relative start instead of base |
+| RelativeOffset | integer        | Offset from relative start to this property |
