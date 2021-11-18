@@ -20,3 +20,16 @@ local CustomPropertyInfo = {
     ["OffsetInternal"] = 0xF40
 }
 ```
+
+## Advanced Example
+```lua
+local CustomPropertyInfo = {
+    ["Name"] = "MyAdvancedCustomProperty",
+    ["Type"] = PropertyTypes.ArrayProperty,
+    ["BelongsToClass"] = "/Script/Engine.Character"
+    ["OffsetInternal"] = 0xF48,
+    ["ArrayProperty"] = {
+        ["Type"] = PropertyTypes.IntProperty
+    }
+}
+```
