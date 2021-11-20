@@ -14,4 +14,4 @@ This overload mimics [FName::FName](https://docs.unrealengine.com/4.27/en-US/API
 ## Return Value
 | # | Type  | Information |
 |---|-------|-------------|
-| 1 | FName | FName corresponding to the string or ComparisonIndex & Number combo, if one exists |
+| 1 | FName | FName corresponding to the string or ComparisonIndex & Number combo, if one exists, or the "None" FName if one doesn't exist |
