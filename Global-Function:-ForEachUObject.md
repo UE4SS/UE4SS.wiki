@@ -1,0 +1,18 @@
+The `ForEachUObject` function iterates every UObject that currently exists in `GUObjectArray`.
+
+The `GUObjectArray` UE4 variable is a large chunked array that contains UObjects.  
+The structure of this array has changed over the years and the `ForEachUObject` function is designed to work identically across all engine versions.
+
+
+## Parameters
+| # | Type     | Information |
+|---|----------|-------------|
+| 1 | function | Callback to execute for every UObject in GUObjectArray |
+
+## Example
+```lua
+-- Warning: This will take quite a while to finish executing due to all of the 'print' calls
+ForEachUObject(function(Object, ChunkIndex, ObjectIndex)
+    print("Chunk: %X | Object: %X | Name: %s", ChunkIndex, ObjectIndex, Object:GetFullName())
+end)
+```
