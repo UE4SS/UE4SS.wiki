@@ -21,3 +21,4 @@ Current status: incomplete.
 [StaticConstructObject](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-StaticConstructObject)  
 [RegisterCustomProperty](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-RegisterCustomProperty)  
 [ForEachUObject](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-ForEachUObject)  
+[NotifyOnNewObject](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-NotifyOnNewObject)  
