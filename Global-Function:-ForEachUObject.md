@@ -13,6 +13,6 @@ The structure of this array has changed over the years and the `ForEachUObject` 
 ```lua
 -- Warning: This will take quite a while to finish executing due to all of the 'print' calls
 ForEachUObject(function(Object, ChunkIndex, ObjectIndex)
-    print("Chunk: %X | Object: %X | Name: %s", ChunkIndex, ObjectIndex, Object:GetFullName())
+    print("Chunk: %X | Object: %X | Name: %s\n", ChunkIndex, ObjectIndex, Object:GetFullName())
 end)
 ```
