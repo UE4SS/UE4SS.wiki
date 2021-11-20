@@ -20,3 +20,4 @@ Current status: incomplete.
 [FName](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-FName)  
 [StaticConstructObject](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-StaticConstructObject)  
 [RegisterCustomProperty](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-RegisterCustomProperty)  
+[ForEachUObject](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-ForEachUObject)  
