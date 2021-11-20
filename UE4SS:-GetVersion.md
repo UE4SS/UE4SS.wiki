@@ -1,5 +1,7 @@
 The `GetVersion` method in the [UE4SS](https://github.com/UE4SS/UE4SS/wiki/Class:-UE4SS) class returns what version of UE4SS is being used.
 
+Consider using the [UnrealVersion](https://github.com/UE4SS/UE4SS/wiki/Class:-UnrealVersion) class for checking versions as it provides functions that are much easier to use.
+
 ## Return Value
 | # | Type    | Information |
 |---|-------- |-------------|
