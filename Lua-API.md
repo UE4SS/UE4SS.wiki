@@ -11,6 +11,7 @@ Current status: incomplete.
 [CustomPropertyInfo](https://github.com/UE4SS/UE4SS/wiki/Table:-CustomPropertyInfo)  
 
 ## Classes
+[RemoteObject](https://github.com/UE4SS/UE4SS/wiki/Class:-RemoteObject)  
 
 ## Global Functions
 [print](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-print)  
