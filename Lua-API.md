@@ -10,6 +10,8 @@ Current status: incomplete.
 [ArrayPropertyInfo](https://github.com/UE4SS/UE4SS/wiki/Table:-ArrayPropertyInfo)  
 [CustomPropertyInfo](https://github.com/UE4SS/UE4SS/wiki/Table:-CustomPropertyInfo)  
 
+## Classes
+
 ## Global Functions
 [print](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-print)  
 [StaticFindObject](https://github.com/UE4SS/UE4SS/wiki/Global-Function%3A-StaticFindObject)  
