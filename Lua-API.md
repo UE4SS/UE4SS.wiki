@@ -22,3 +22,4 @@ Current status: incomplete.
 [RegisterCustomProperty](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-RegisterCustomProperty)  
 [ForEachUObject](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-ForEachUObject)  
 [NotifyOnNewObject](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-NotifyOnNewObject)  
+[ExecuteWithDelay](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-ExecuteWithDelay)  
