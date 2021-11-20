@@ -10,5 +10,5 @@ The `GetVersion` method in the [UE4SS](https://github.com/UE4SS/UE4SS/wiki/Class
 ## Example
 ```lua
 local Major, Minor, Hotfix = UE4SS.GetVersion()
-print(string.format("%d.%d.%d\n", Major, Minor, Hotfix))
+print(string.format("UE4SS v%d.%d.%d\n", Major, Minor, Hotfix))
 ```
