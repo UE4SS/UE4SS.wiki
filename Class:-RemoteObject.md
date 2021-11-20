@@ -2,7 +2,7 @@ The `RemoteObject` class is the first of two base objects that all other objects
 
 It contains a pointer to a C++ object that is typically owned by the game.
 
-### Inheritance
+## Inheritance
 None
 
 ## Methods
