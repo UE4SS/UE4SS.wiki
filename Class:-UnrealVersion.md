@@ -1,4 +1,4 @@
-The `UnrealVersion` class contains helper functions for retrieving which version of Unreal Engine is used.
+The `UnrealVersion` class contains helper functions for retrieving which version of Unreal Engine that is being used.
 
 ## Inheritance
 None
