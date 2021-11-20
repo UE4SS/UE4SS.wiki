@@ -13,6 +13,8 @@ Current status: incomplete.
 ## Classes
 [RemoteObject](https://github.com/UE4SS/UE4SS/wiki/Class:-RemoteObject)  
 [LocalObject](https://github.com/UE4SS/UE4SS/wiki/Class:-LocalObject)  
+[UnrealVersion](https://github.com/UE4SS/UE4SS/wiki/Class:-UnrealVersion)  
+[UE4SS](https://github.com/UE4SS/UE4SS/wiki/Class:-UE4SS)  
 
 ## Global Functions
 [print](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-print)  
