@@ -7,6 +7,8 @@ The `ExecuteWithDelay` asynchronously executes the supplied callback after the s
 | 2 | function | The callback to execute after the supplied delay is over |
 
 ## Example
+```
 ExecuteWithDelay(2000, function()
     print("Executed after a 2 second delay\n")
 end)
+```
