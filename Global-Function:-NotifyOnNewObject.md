@@ -13,3 +13,10 @@ The provided class must exist before this calling this function.
 | # | Type    | Information |
 |---|---------|-------------|
 | 1 | UObject | The constructed object |
+
+## Example
+```lua
+NotifyOnNewObject("/Script/Engine.Actor", function(ConstructedObject)
+    print(string.format("Constructed: %s\n", ConstructedObject:GetFullName()))
+end)
+```
