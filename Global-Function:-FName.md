@@ -10,3 +10,8 @@ This overload mimics [FName::FName](https://docs.unrealengine.com/4.27/en-US/API
 | # | Type     | Information |
 |---|----------|-------------|
 | 1 | integer  | 64-bit integer, covering both 'ComparisonIndex' and 'Number', that you'd like to get an FName representation of |
+
+## Return Value
+| # | Type  | Information |
+|---|-------|-------------|
+| 1 | FName | FName corresponding to the string or ComparisonIndex & Number combo, if one exists |
