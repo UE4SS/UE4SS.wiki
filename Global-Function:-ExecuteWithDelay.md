@@ -9,6 +9,6 @@ The `ExecuteWithDelay` asynchronously executes the supplied callback after the s
 ## Example
 ```lua
 ExecuteWithDelay(2000, function()
-    print("Executed after a 2 second delay\n")
+    print("Executed asynchronously after a 2 second delay\n")
 end)
 ```
