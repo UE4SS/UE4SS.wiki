@@ -1,10 +1,10 @@
 The `UObject` class is the base that most Unreal Engine game objects inherit from.
 
 ## Inheritance
-None
+[RemoteObject](https://github.com/UE4SS/UE4SS/wiki/Class:-RemoteObject)
 
 ## Meta Methods
-[__index](#)
+[__index](#)  
 [__newindex](#)
 
 ## Methods
