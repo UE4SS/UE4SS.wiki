@@ -15,6 +15,7 @@ Current status: incomplete.
 [LocalObject](https://github.com/UE4SS/UE4SS/wiki/Class:-LocalObject)  
 [UnrealVersion](https://github.com/UE4SS/UE4SS/wiki/Class:-UnrealVersion)  
 [UE4SS](https://github.com/UE4SS/UE4SS/wiki/Class:-UE4SS)  
+[Mod](https://github.com/UE4SS/UE4SS/wiki/LuaAPI-%23%23-Class:-Mod)  
 
 ## Global Functions
 [print](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-print)  
