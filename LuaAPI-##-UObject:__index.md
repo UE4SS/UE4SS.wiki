@@ -1,6 +1,6 @@
 The `__index` meta method in the [UObject](https://github.com/UE4SS/UE4SS/wiki/LuaAPI-%23%23-Class:-UObject) class returns either a member variable (reflected property or custom property) or a UFunction.
 
-This method can return any type, and you can use the [UObject:type](#) function on the returned value to figure out the type if the type is non-trivial.  
+This method can return any type, and you can use the [UObject.type](#) function on the returned value to figure out the type if the type is non-trivial.  
 If the type is trivial, use the regular `type` Lua function.
 
 ## Return Value
