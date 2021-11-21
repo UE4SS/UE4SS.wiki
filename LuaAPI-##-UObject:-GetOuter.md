@@ -11,6 +11,6 @@ This is equivalent to `Object->OuterPrivate` in Unreal.
 ```lua
 local Character = FindFirstOf("Character")
 if Character:IsValid() then
-    print(string.format("Character Outer: %s\n", Character:GetOuter():GetAddress()))
+    print(string.format("Character Outer: 0x%X\n", Character:GetOuter():GetAddress()))
 end
 ```
