@@ -8,7 +8,7 @@ The `UObject` class is the base that most Unreal Engine game objects inherit fro
 [__newindex](https://github.com/UE4SS/UE4SS/wiki/LuaAPI-%23%23-UObject:__newindex)
 
 ## Methods
-[GetFullName](https://github.com/UE4SS/UE4SS/wiki/LuaAPI-%23%23-UObject:GetFullName)  
+[GetFullName](https://github.com/UE4SS/UE4SS/wiki/LuaAPI-%23%23-UObject%3A-GetFullName)  
 [GetFName](https://github.com/UE4SS/UE4SS/wiki/LuaAPI-%23%23-UObject:GetFName)  
 [GetAddress](https://github.com/UE4SS/UE4SS/wiki/LuaAPI-%23%23-UObject:GetAddress)  
 [GetClass](https://github.com/UE4SS/UE4SS/wiki/LuaAPI-%23%23-UObject:GetClass)  
