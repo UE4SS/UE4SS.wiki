@@ -8,5 +8,7 @@ The `GetFullName` method in the [UObject](https://github.com/UE4SS/UE4SS/wiki/Lu
 ## Example
 ```lua
 local Character = FindFirstOf("Character")
-print(string.format("Character: %s\n", Character:GetFullName()))
+if Character:IsValid() then
+    print(string.format("Character: %s\n", Character:GetFullName()))
+end
 ```
