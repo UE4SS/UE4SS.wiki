@@ -1,6 +1,6 @@
 These are the Lua API functions available in UE4SS, on top of the standard libraries that Lua comes with by defualt.  
 Updated for version: 1.1.  
-Current status: incomplete.
+Current status: **incomplete**.
 
 ## Table Definitions
 [Key](https://github.com/UE4SS/UE4SS/wiki/Table:-Key)  
