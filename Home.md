@@ -1,7 +1,7 @@
 # Unreal Engine 4 Scripting System
 
 ## Wiki Links
-[Lua API](https://github.com/UE4SS/UE4SS/wiki/Lua-API)
+[Lua API - Overview](https://github.com/UE4SS/UE4SS/wiki/Lua-API)
 
 ## Guides
 [Full installation guide](https://github.com/UE4SS/UE4SS/blob/master/Guides/FullInstallationGuide.md)  
