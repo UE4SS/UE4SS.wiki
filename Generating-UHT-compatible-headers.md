@@ -6,6 +6,7 @@ The key bind to generate headers is by default CTRL + Numpad 9, and it can be ch
 To utilize the generated headers to their full potential, see [UE4GameProjectGenerator](https://github.com/Archengius/UE4GameProjectGenerator) by Archengius.
 
 These are some general instructions of how to generate a project and it also covers a few errors that you are likely to encounter.
+
 These were created based on the problems that occurred when creating the DRG template project, and so they might not be 100% relevant to your particular game.
 
 First do:
