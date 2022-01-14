@@ -3,7 +3,7 @@ The `GetFullName` method in the [UObject](https://github.com/UE4SS/UE4SS/wiki/Cl
 ## Return Value
 | # | Type                     | Information |
 |---|------------------------- |-------------|
-| 1 | string                   |             |
+| 1 | string                   | Type, path & object name            |
 
 ## Example
 ```lua
