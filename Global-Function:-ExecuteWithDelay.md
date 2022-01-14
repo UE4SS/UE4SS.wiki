@@ -1,4 +1,4 @@
-The `ExecuteWithDelay` asynchronously executes the supplied callback after the supplied delay is over.
+The `ExecuteWithDelay` function asynchronously executes the supplied callback after the supplied delay is over.
 
 ## Parameters
 | # | Type     | Information |
