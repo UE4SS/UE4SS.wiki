@@ -7,7 +7,7 @@ You can use the 'type()' function on the returned value to figure out what Lua c
 |---|------------------------- |-------------|
 | 1 | UObject, UStruct, TArray |             |
 
-## Example #1
+## Example
 Retrieves the value of 'MaxParticleResize' in the first instance of class 'UEngine' from memory.
 ```lua
 local Engine = FindFirstOf("Engine")
