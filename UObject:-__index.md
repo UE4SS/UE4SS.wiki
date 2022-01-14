@@ -1,4 +1,4 @@
-The `__index` method in the [UObject](https://github.com/UE4SS/UE4SS/wiki/Class:-UObject) class attempts to return either a member variable or a callable UFunction
+The `__index` method in the [UObject](https://github.com/UE4SS/UE4SS/wiki/Class:-UObject) class attempts to return either a member variable or a callable UFunction.
 
 You can use the 'type()' function on the returned value to figure out what Lua class it's using (if non-trivial type).
 
