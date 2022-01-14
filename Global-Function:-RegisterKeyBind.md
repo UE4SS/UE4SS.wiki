@@ -1,4 +1,4 @@
-The `RegisterKeyBind` is used to bind a key on the keyboard to a Lua function.
+The `RegisterKeyBind` function is used to bind a key on the keyboard to a Lua function.
 
 Callbacks registered with this function are only executed when either the game or the debug console is in focus.  
 
