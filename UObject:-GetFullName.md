@@ -10,5 +10,5 @@ The `GetFullName` method in the [UObject](https://github.com/UE4SS/UE4SS/wiki/Cl
 local Engine = FindFirstOf("Engine")
 print(string.format("Engine Name: %s", Engine:GetFullName()))
 
--- Output: FGGameEngine /Engine/Transient.FGGameEngine_2147482618
+-- Output: "Engine Name: FGGameEngine /Engine/Transient.FGGameEngine_2147482618"
 ```
