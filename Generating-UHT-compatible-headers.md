@@ -124,4 +124,19 @@ Add the following 4 lines in the "Plugins" section in the generated "cyubeVR.upr
     "Name": "ChaosEditor",
     "Enabled": false
 }
+
+Packing for first time, you will get "game target not found" errors. Close Rider and UEE. Then, copy and paste the cyubeVREditor.Target.cs file (inside Source folder) and name it cyubeVRGame.Target.cs. Then replace any mentions of "editor" and replace with "game" inside of this new file (or just put this code into the file):
+using UnrealBuildTool;
+
+public class cyubeVRGameTarget : TargetRules {
+	public cyubeVRGameTarget(TargetInfo Target) : base(Target) {
+		Type = TargetType.Game;
+		DefaultBuildSettings = BuildSettingsVersion.V2;
+		ExtraModuleNames.AddRange(new string[] {
+			"cyubeVR",
+		});
+	}
+}
+
+If you get the "failed to create version memory for PCH" errors when trying to build or pack, do it again.
 ```
