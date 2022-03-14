@@ -119,7 +119,7 @@ struct TStructOpsTypeTraits<FGripComponentEndPhysicsTickFunction> : public TStru
     };
 };
 
-Add the following 4 lines in the "Plugins" section in the generated "FSD.uproject":
+Add the following 4 lines in the "Plugins" section in the generated "cyubeVR.uproject":
 {
     "Name": "ChaosEditor",
     "Enabled": false
