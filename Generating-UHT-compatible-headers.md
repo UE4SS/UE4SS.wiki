@@ -102,7 +102,9 @@ Set the "_MAX UMETA(Hidden)," to "_MAX = 0xFF UMETA(Hidden)," in:
     - EUGCMatchingUGCTypeBP.h
     - EItemPreviewTypeBP.h
 
-Remove the constructor from IpNetDriverUWorks.h and cpp files.
+In IpNetDriverUWorks.h and cpp files.
+Add as a parameter to the constructor: "const FObjectInitializer& ObjectInitializer"
+Add before the "{" in the cpp file: ": UIpNetDriver(ObjectInitializer)"
 
 Remove TEnumAsByte<> (but not the type inside of it) in:
     - OnInput inside VRGripInterface.h
