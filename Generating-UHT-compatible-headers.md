@@ -5,9 +5,9 @@ The key bind to generate headers is by default CTRL + Numpad 9, and it can be ch
 
 To utilize the generated headers to their full potential, see [UE4GameProjectGenerator](https://github.com/Archengius/UE4GameProjectGenerator) by Archengius.
 
-These are some general instructions of how to generate a project and it also covers a few errors that you are likely to encounter.
-The following errors & solutions is what was found when generating projects for various games.
-Note that you can check here for solutions even if your game isn't listed below.
+These are some general instructions of how to generate a project and it also covers a few errors that you are likely to encounter.  
+The following errors & solutions is what was found when generating projects for various games.  
+Note that you can check here for solutions even if your game isn't listed below.  
 
 ## Deep Rock Galactic
 ```
