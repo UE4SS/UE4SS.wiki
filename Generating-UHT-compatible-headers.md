@@ -6,20 +6,20 @@ The key bind to generate headers is by default CTRL + Numpad 9, and it can be ch
 To utilize the generated headers to their full potential, see [UE4GameProjectGenerator](https://github.com/Archengius/UE4GameProjectGenerator) by Archengius.
 
 These are some general instructions of how to generate a project and it also covers a few errors that you are likely to encounter.
+The following errors & solutions is what was found when generating projects for various games.
+Note that you can check here for solutions even if your game isn't listed below.
 
-These are based on the problems that occurred when creating the DRG template project, and so they might not be 100% relevant to your particular game.
-
-First do:
+## Deep Rock Galactic
 ```
+First do:
 Generate project using commandlet
-Double click FSD.uproject and hit "compile anyway" when prompted to build plugin modules.
+Double click the <GameName>.uproject file and hit "compile anyway" when prompted to build plugin modules.
 Then press OK when it fails.
 Then open it in Rider.
 Build once until first error.
 Close Rider.
-```
+
 Then do, in no particular order:
-```
 Replace ModIo 'Sources' folder and 'modio.uplugin' with the stuff from https://github.com/modio/modio-ue4/releases
 
 
@@ -58,4 +58,70 @@ Copy the EditorTarget file, rename it to FSDGame.Target, and inside of it change
 
 Packing for first time, linker errors:
 Ctrl + T look for IMPLEMENT_MODULE (located in FSDModule.cpp). Replace this line with IMPLEMENT_PRIMARY_GAME_MODULE(FDefaultGameModuleImpl, FSD, "FSD");
+```
+
+## cyubeVR
+```
+Convert GameProjectGenerator to 4.27
+
+Right click generated project and open with IDE (e.g. Rider)
+
+Rename the following files in UWorksWeb to add a "2" at the end (or anything. Make sure refactor function is used to rename all instances of those files):
+    - FindOrCreateLeaderboardDelegateDelegate.h
+    - FindOrCreateLeaderboardMinimalDelegateDelegate.h
+    - GetNumberOfCurrentPlayersDelegateDelegate.h
+    - GetNumberOfCurrentPlayersMinimalDelegateDelegate.h
+
+Replace UCLASS(DefaultConfig) with UCLASS(config = Engine, DefaultConfig) in:
+    - GoogleAnalyticsSettings.h
+    - LivPluginSettings.h
+    - DLSSSetings.h
+    - VRGlobalSettings.h (don't remove BlueprintType flag)
+
+Replace UCLASS( ProjectUserConfig) with UCLASS(config = Engine, ProjectUserConfig) in:
+    - DLSSOverrideSettings.h
+
+Remove BlueprintReadWrite flag from:
+    - LiveCaptureContext.h
+        - TArray<TWeakObjectPtr<UPrimitiveComponent>> HiddenComponents;
+        - TArray<TWeakObjectPtr<AActor>> HiddenActors;
+    - UInt32.h - uint32 Value;
+    - UInt64.h - uint64 Value;
+    - DLSSSettings.h - uint32 NVIDIANGXApplicationId;
+    - MeshComponentInfo.h - all properties
+    - TexSource.h - all properties
+
+Remove BlueprintCallable flag from:
+    - LightReceiveInterface.h - all functions
+
+Comment out UFUNCTION(BlueprintCallable) from following functions in ReceiveLightActor.h:
+    - UseActorCustomLocation
+    - GetActorCustomLocation
+
+Set the "_MAX UMETA(Hidden)," to "_MAX = 0xFF UMETA(Hidden)," in:
+    - EUGCMatchingUGCTypeBP.h
+    - EItemPreviewTypeBP.h
+
+Remove the constructor from IpNetDriverUWorks.h and cpp files.
+
+Remove TEnumAsByte<> (but not the type inside of it) in:
+    - OnInput inside VRGripInterface.h
+    - OnEndPlay inside VRGripScriptBase.h and its _Implementation version in the .cpp file
+    - SetMobilityAllEvent inside DeerCPP.h and its _Implementation version in the .cpp file
+
+Add this code underneath the struct in GripComponentEndPhysicsTickFunction.h:
+template<>
+struct TStructOpsTypeTraits<FGripComponentEndPhysicsTickFunction> : public TStructOpsTypeTraitsBase2<FGripComponentEndPhysicsTickFunction>
+{
+    enum
+    {
+        WithCopy = false
+    };
+};
+
+Add the following 4 lines in the "Plugins" section in the generated "FSD.uproject":
+{
+    "Name": "ChaosEditor",
+    "Enabled": false
+}
 ```
