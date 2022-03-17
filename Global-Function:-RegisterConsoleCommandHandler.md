@@ -1,6 +1,6 @@
 ###### _Added in: 1.2_
 
-The `RegisterCustomConsoleCommand` function executes the provided Lua function whenever the supplied custom command is entered into the UE console.
+The `RegisterConsoleCommandHandler` function executes the provided Lua function whenever the supplied custom command is entered into the UE console.
 
 ## Parameters
 | # | Type     | Information |
@@ -10,7 +10,7 @@ The `RegisterCustomConsoleCommand` function executes the provided Lua function w
 
 ## Example
 ```lua
-RegisterCustomConsoleCommand("CommandExample", function(FullCommand, Parameters)
+RegisterConsoleCommandHandler("CommandExample", function(FullCommand, Parameters)
     print("Custom command callback for 'CommandExample' command executed.\n")
     print(string.format("Full command: %s\n", FullCommand))
     print(string.format("Number of parameters: %i\n", #Parameters))
