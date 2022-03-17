@@ -32,4 +32,5 @@ Current status: **incomplete**.
 [NotifyOnNewObject](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-NotifyOnNewObject)  
 [ExecuteWithDelay](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-ExecuteWithDelay)  
 [ExecuteAsync](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-ExecuteAsync)  
-[RegisterCustomConsoleCommand](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-RegisterCustomConsoleCommand)  
+[RegisterConsoleCommandHandler](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-RegisterConsoleCommandHandler)  
+[LoadAsset](https://github.com/UE4SS/UE4SS/wiki/Global-Function:-LoadAsset)
