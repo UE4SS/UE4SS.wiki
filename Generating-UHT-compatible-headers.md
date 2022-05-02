@@ -1,15 +1,25 @@
 # Generating UHT compatible headers
-### The UHT header generator is only supported in 4.25+ for now.
+## Supported versions
+
+While he UHT header generator is only supported in 4.25+, it has worked (not guaranteed) for older game versions (tested on 4.18.3) if you generate the files on 4.27 and port everything over, making sure that you remove the following from every Build.cs in the project:
+```
+        bLegacyPublicIncludePaths = false;
+        ShadowVariableWarningLevel = WarningLevel.Warning;
+```
+
+## How to use
 
 The key bind to generate headers is by default CTRL + Numpad 9, and it can be changed in `Mods/UHTCompatibleHeaderGeneratorMod/Scripts/main.lua`
 
 To utilize the generated headers to their full potential, see [UE4GameProjectGenerator](https://github.com/Archengius/UE4GameProjectGenerator) by Archengius.
 
+## Instructions for possible errors you may encounter
+
 These are some general instructions of how to generate a project and it also covers a few errors that you are likely to encounter.  
 The following errors & solutions is what was found when generating projects for various games.  
 Note that you can check here for solutions even if your game isn't listed below. Error lists compiled by Buckminsterfullerene and CheatingMuppet.
 
-## Deep Rock Galactic
+### Deep Rock Galactic
 ```
 ========================== First do: ==========================
 Convert GameProjectGenerator to 4.27
@@ -48,7 +58,7 @@ Packing for first time, linker errors:
 Ctrl + T look for IMPLEMENT_MODULE (located in FSDModule.cpp). Replace this line with IMPLEMENT_PRIMARY_GAME_MODULE(FDefaultGameModuleImpl, FSD, "FSD");
 ```
 
-## cyubeVR
+### cyubeVR
 ```
 Convert GameProjectGenerator to 4.27
 
