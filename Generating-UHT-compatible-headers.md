@@ -19,6 +19,27 @@ These are some general instructions of how to generate a project and it also cov
 The following errors & solutions is what was found when generating projects for various games.  
 Note that you can check here for solutions even if your game isn't listed below. Error lists compiled by Buckminsterfullerene and CheatingMuppet.
 
+### Tick Functions fix
+```
+When you've got a tick function like this:
+USTRUCT(BlueprintType)
+struct FTresCollMgrDetectUpdateGrassBumpTickFunction : public FTresCollMgrSubTickFunction {
+    GENERATED_BODY()
+public:
+    TRESGAME_API FTresCollMgrDetectUpdateGrassBumpTickFunction();
+};
+
+Add code like this to the bottom:
+template<>
+struct TStructOpsTypeTraits<FTresCollMgrDetectUpdateGrassBumpTickFunction> : public TStructOpsTypeTraitsBase2<FTresCollMgrDetectUpdateGrassBumpTickFunction>
+{
+    enum
+    {
+        WithCopy = false
+    };
+};
+```
+
 ### Deep Rock Galactic
 ```
 ========================== First do: ==========================
