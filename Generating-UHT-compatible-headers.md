@@ -1,37 +1,63 @@
 # Generating UHT compatible headers
 ## Supported versions
 
-While he UHT header generator is only supported in 4.25+, it has worked (not guaranteed) for older game versions (tested on 4.18.3) if you generate the files on 4.27 and port everything over, making sure that you remove the following from every Build.cs in the project:
-```
-        bLegacyPublicIncludePaths = false;
-        ShadowVariableWarningLevel = WarningLevel.Warning;
-```
+While the UHT header generator is only officially supported in 4.25+, it has worked for older game versions (tested on 4.18.3; 4.17 (has some default property issues that should be fixed soon)).
 
 ## How to use
 
 The key bind to generate headers is by default CTRL + Numpad 9, and it can be changed in `Mods/UHTCompatibleHeaderGeneratorMod/Scripts/main.lua`
 
-To utilize the generated headers to their full potential, see [UE4GameProjectGenerator](https://github.com/Archengius/UE4GameProjectGenerator) by Archengius.
+To utilize the generated headers to their full potential, see [UE4GameProjectGenerator](https://github.com/Archengius/UE4GameProjectGenerator) by Archengius.  The project generator only works in >4.25.  If generating a project for an older engine version, generate it by compiling the project generator for 4.25+. Before compiling the projectgencommandlet, open GameProjectGenerator.uproject and your game's pluginmanifest or .uproject and add any default engine plugins used by the game or plugins that the game uses and you found open source or purchased (it is not recommended to include purchased plugins in a public uproject) to the commandlet's uproject file.
+
+After compiling the commandlet and running it on your game files, simply change the engine version in the generated .uproject to the correct engine version for your game.
+
+![image](https://user-images.githubusercontent.com/73571427/184372672-60d8579e-51c3-4d1e-9839-73af5d96ff21.png)
+
+This commandlet will enter the CLI commands for the project gen for you, and make a batch file to regenerate with the same settings (e.g., to regenerate after a major game update). https://github.com/bananaturtlesandwich/UE4-Mod-Tools/releases/tag/UE4ProjectGen-GUI
+
+
+
+
+
+
+## Recommended settings:
+
+It is recommended to use the override settings in UE4SS to make your project more powerful.  If you want the property/class to be accurate to the dev's version instead, it is recommended to at least use the MakeEnumClassesBlueprintType override, though some enums may need to be changed afterwards.
+
+![image](https://user-images.githubusercontent.com/73571427/184367440-30dbd198-3018-432b-82d3-b5160ff33490.png)
+
+
+
+## Possible inaccurate generation issues:
+
+### Note the UE4SS CXX dumps do not currently have accurate padding.  An SDK dump generated from another source may be a better source for determining the below corrections if it generates with correct padding, particularly for the bitfield checks.
+
+Certain default properties may not generate correctly in older engine versions.  For example, SoftObjectProperty was called AssetObjectProperty and SoftClassProperty was AssetClassProperty in <4.17.  It is recommended to also generate an SDK/CXX dump to check for those properties and correct them in your project.  The default generation for these properties should be fixed in a UE4SS update soon.
+
+Bitfields will always generate as uint8.  However, they may actually be declared as uint32 in the original source.  You can try to determine the actual size based on the CXX/SDK dump to correct these.  In a CXX dump the bitfields will show the same offset. If there are multiple bitfields at the same offset and the next property is 4 bytes after that offset, then the bitfield should be changed to uint32.
+
+The UHT generator currently has a bug when generating "Instanced" property flags, and will generate many as "Export" instead.  Export is implied with the Instanced flag, and Export alone is rarely used.  Most Export flags can safely be replaced with "Instanced".  An SDK dump may also give you info on the correct flag here.
+
 
 ## Instructions for possible errors you may encounter
 
 These are some general instructions of how to generate a project and it also covers a few errors that you are likely to encounter.  
 The following errors & solutions is what was found when generating projects for various games.  
-Note that you can check here for solutions even if your game isn't listed below. Error lists compiled by Buckminsterfullerene and CheatingMuppet.
+Note that you can check here for solutions even if your game isn't listed below. Error lists compiled by Buckminsterfullerene, CheatingMuppet and Narknon.
 
 ### Tick Functions fix
 ```
 When you've got a tick function like this:
 USTRUCT(BlueprintType)
-struct FTresCollMgrDetectUpdateGrassBumpTickFunction : public FTresCollMgrSubTickFunction {
+struct FNameofGameStructTickFunction : public FNameofGameStructParentTickFunction {
     GENERATED_BODY()
 public:
-    TRESGAME_API FTresCollMgrDetectUpdateGrassBumpTickFunction();
+    GAMENAME_API FNameofGameStructTickFunction();
 };
 
 Add code like this to the bottom:
 template<>
-struct TStructOpsTypeTraits<FTresCollMgrDetectUpdateGrassBumpTickFunction> : public TStructOpsTypeTraitsBase2<FTresCollMgrDetectUpdateGrassBumpTickFunction>
+struct TStructOpsTypeTraits<FNameofGameStructTickFunction> : public TStructOpsTypeTraitsBase2<FNameofGameStructTickFunction>
 {
     enum
     {
@@ -39,6 +65,18 @@ struct TStructOpsTypeTraits<FTresCollMgrDetectUpdateGrassBumpTickFunction> : pub
     };
 };
 ```
+
+### Inherited Virtuals
+
+UE4SS is unable to generate inherited virtuals if they are unreflected.  This is often the source of ```LNK2001: unresolved external symbol``` errors, particularly when a class inherits from an interface.  The build log is often not helpful for determining which file needs these virtuals.  To determine the file that they need to be added to, search for the virtual function listed in the error or for the class of the function in the engine, e.g., ```Module.AkAudio.cpp.obj : error LNK2001: unresolved external symbol "public: virtual class FString const __cdecl UInterpTrack::GetEdHelperClassName(void)const``` you could search for GetEdHelperClassName or UInterpTrack.  Find the parent function and then find any classes within your project that inherit from same.  Ideally find a sample of another class that inherits those virtuals within the engine on which to base your fixes, and copy the implementations from same into your affected project files, being sure to change the class name to match the class in your project.  You typically will also want to delete the logic in the implementations to simply return the correct type of data or "null" without actually running any logic.
+
+### Game Target Generation
+
+The project gen commandlet does not generate a game target file.  Copy and duplicate your GameNameEditor.target.cs file in the same location.  Remove Editor from the name.  Open the file and delete "Editor" in the red crossed locations, and replace "Editor" with "Game" in the highlighted location.
+
+![image](https://user-images.githubusercontent.com/73571427/184372165-a365e6a9-4665-469d-a481-ef2b300240e7.png)
+
+
 
 ### Deep Rock Galactic
 ```
@@ -146,7 +184,7 @@ Add the following 4 lines in the "Plugins" section in the generated "cyubeVR.upr
     "Enabled": false
 }
 
-Packing for first time, you will get "game target not found" errors. Close Rider and UEE. Then, copy and paste the cyubeVREditor.Target.cs file (inside Source folder) and name it cyubeVRGame.Target.cs. Then replace any mentions of "editor" and replace with "game" inside of this new file (or just put this code into the file):
+Packing for first time, you will get "game target not found" errors. Close Rider and UE. Then, copy and paste the cyubeVREditor.Target.cs file (inside Source folder) and name it cyubeVRGame.Target.cs. Then replace any mentions of "editor" and replace with "game" inside of this new file (or just put this code into the file):
 using UnrealBuildTool;
 
 public class cyubeVRGameTarget : TargetRules {
