@@ -30,7 +30,10 @@ It is recommended to use the override settings in UE4SS to make your project mor
 
 ## Possible inaccurate generation issues:
 
-### Note the UE4SS CXX dumps do not currently have accurate padding.  An SDK dump generated from another source may be a better source for determining the below corrections if it generates with correct padding, particularly for the bitfield checks.
+UE4SS has two different types of generators, a UHT compatible generator and what's called a CXX generator.  
+The UHT compatible generator is what's used when creating a .uproject file with the UE4GameProjectGenerator, and the CXX generator is a very shoddily made generator that doesn't generate UHT macros or proper #include statements but it does generate headers for core UE classes which the UHT generator doesn't.
+
+#### Note the UE4SS CXX dumps do not currently have accurate padding.  An SDK dump generated from another source may be a better source for determining the below corrections if it generates with correct padding, particularly for the bitfield checks.
 
 Certain default properties may not generate correctly in older engine versions.  For example, SoftObjectProperty was called AssetObjectProperty and SoftClassProperty was AssetClassProperty in <4.17.  It is recommended to also generate an SDK/CXX dump to check for those properties and correct them in your project.  The default generation for these properties should be fixed in a UE4SS update soon.
 
